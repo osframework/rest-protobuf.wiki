@@ -1,4 +1,3 @@
-# GettingStarted
 A quick reference guide for members of the OSFramework Project [Committers](https://github.com/orgs/osframework/teams/committers) team and other GitHub members who may want to submit pull requests.
 
 ## Development Environment
@@ -17,5 +16,6 @@ A quick reference guide for members of the OSFramework Project [Committers](http
 1. Clone rest-protobuf to your local machine
 2. Initialize git-flow in your local repository
 
-    $ git flow init
+        $ git flow init
+        $ git checkout develop
 
